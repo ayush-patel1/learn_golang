@@ -1,0 +1,8 @@
+/.vscode/
+*.exe
+main.exe
+*.log
+bin/
+*.tmp
+Thumbs.db
+/.idea/
